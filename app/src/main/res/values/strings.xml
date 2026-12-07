@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">OmniVision 3D</string>
+
+    <!-- Navigation -->
+    <string name="nav_vision">Vision</string>
+    <string name="nav_studio">3D Studio</string>
+    <string name="nav_chat">Mirza Hub</string>
+    <string name="nav_alerts">Audio</string>
+    <string name="nav_logs">Database</string>
+    <string name="download_app_apk">Download APK</string>
+    <string name="chat_ai_notice">Cloud Gemini AI memerlukan Firebase. Mirza Hub menampilkan respons sampel &amp; membaca Database Room lokal.</string>
+
+    <!-- Vision Screen -->
+    <string name="vision_title">Real-Time AI Vision</string>
+    <string name="vision_subtitle">ML Kit Multi-Object &amp; Scene Detector</string>
+    <string name="vision_permission_title">Camera Access Required</string>
+    <string name="vision_permission_body">Enable camera access to scan objects in real time with voice alerts, or pick any image from your gallery.</string>
+    <string name="vision_grant_camera">Enable Live Camera</string>
+    <string name="vision_pick_image">Analyze Photo</string>
+    <string name="vision_ai_notice">Cloud Gemini AI requires Firebase setup. Showing sample AI scene insights — on-device ML Kit detection is live.</string>
+    <string name="vision_spawn_3d">Send to 3D Studio</string>
+
+    <!-- 3D Studio Screen -->
+    <string name="studio_title">3-Mode 3D Studio</string>
+    <string name="studio_add_param">Add Unlimited Parameter</string>
+    <string name="studio_save_preset">Save Preset</string>
+    <string name="studio_ai_choreo">AI Choreography</string>
+    <string name="studio_ai_notice">Cloud Gemini AI requires Firebase setup. Showing sample AI choreography rig — all unlimited 3D parameters run locally at 60fps.</string>
+
+    <!-- Voice & Audio Screen -->
+    <string name="alerts_title">Voice &amp; Sound Alerts</string>
+    <string name="alerts_test_sound">Test Alert Audio</string>
+    <string name="alerts_add_rule">Add Unlimited Rule</string>
+
+    <!-- Logs Screen -->
+    <string name="logs_title">Unlimited Logs &amp; Rigs</string>
+    <string name="logs_clear">Clear Logs</string>
+</resources>

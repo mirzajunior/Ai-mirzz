@@ -1,0 +1,6 @@
+{
+  "name": "OmniVision 3D",
+  "description": "AI real-time object detection with voice alerts and an unlimited-parameter 3-mode 3D model animation studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
